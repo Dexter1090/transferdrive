@@ -28,7 +28,7 @@ section{padding-block:clamp(52px,8vw,96px)}
 .btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:26px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;margin-top:24px}
 footer{border-top:1px solid var(--line);color:var(--mut);font-size:15px}
 footer .in{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:center;padding-block:26px}
-footer .dl{display:flex;align-items:center;gap:8px;color:var(--ink);font-weight:600;margin-right:auto}footer .dl svg{width:30px;height:30px}footer a{display:inline-flex;align-items:center;min-height:44px}
+footer .dl{display:flex;align-items:center;gap:8px;margin-right:auto}footer .dl svg{width:auto;height:20px}footer a{display:inline-flex;align-items:center;min-height:44px}
 .doc{max-width:760px;padding-block:28px 72px}.doc h1{font-size:clamp(34px,5vw,48px)}.doc h2{font-size:24px;margin:44px 0 10px}
 .doc p+p,.doc ul{margin-top:12px}.doc ul{padding-left:20px}.doc li{margin:8px 0}.doc .fecha{color:var(--mut);margin-top:12px}
 .sum{background:var(--soft);border-radius:24px;padding:24px;margin-top:28px;font-size:18px}

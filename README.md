@@ -1,6 +1,6 @@
 # TransferDrive
 
-Página principal y política de privacidad de TransferDrive, de DexterLabs, publicadas con GitHub Pages.
+Página principal y política de privacidad de TransferDrive, de DexStudio, publicadas con GitHub Pages.
 
 - Inicio: https://dexter1090.github.io/transferdrive/
 - Privacidad: https://dexter1090.github.io/transferdrive/privacidad.html
